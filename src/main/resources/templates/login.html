@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Вход - ApexSelect</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-body">
+
+    <!-- Основной контент -->
+    <main class="auth-main">
+        <div class="auth-container">
+            <div class="card">
+                <div class="logo">
+                    <h1>Вход в систему</h1>
+                    <p>Добро пожаловать обратно</p>
+                </div>
+                
+                <div class="accent-line"></div>
+                
+                <form th:action="@{/login}" method="post">
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="username" class="form-input" 
+                               placeholder="your.email@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" name="password" class="form-input" 
+                               placeholder="Введите ваш пароль" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Войти</button>
+                </form>
+                
+                <div class="links">
+                    <p class="link-text">Нет аккаунта?</p>
+                    <a th:href="@{/register}" class="link">Зарегистрироваться</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

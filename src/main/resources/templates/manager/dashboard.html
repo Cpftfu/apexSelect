@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Панель менеджера - ApexSelect</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="dashboard-container">
+    <header class="header">
+        <div class="header-container">
+            <div>
+                <div class="brand">ApexSelect</div>
+                <div class="brand-slogan">HR платформа для подбора персонала</div>
+            </div>
+            <nav class="header-nav">
+                <a href="#" class="header-nav-link">Команда</a>
+                <a href="#" class="header-nav-link">Вакансии</a>
+                <a href="#" class="header-nav-link">Аналитика</a>
+                <a href="#" class="header-nav-link">Бюджет</a>
+                <form th:action="@{/logout}" method="post" style="display: inline;">
+                    <button type="submit" class="header-logout-btn">Выйти</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="dashboard-content">
+            <div class="welcome-card">
+                <h1>Панель менеджера</h1>
+                <p>Управление процессами подбора и командой рекрутеров</p>
+                
+                <div class="role-badge">МЕНЕДЖЕР</div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">Рекрутеров в команде</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">23</div>
+                        <div class="stat-label">Открытых вакансий</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">78%</div>
+                        <div class="stat-label">Эффективность</div>
+                    </div>
+                </div>
+
+                <div class="dashboard-actions">
+                    <a href="#" class="action-btn action-primary">Управление командой</a>
+                    <a href="#" class="action-btn action-secondary">Аналитика подбора</a>
+                    <a href="#" class="action-btn action-secondary">Бюджетирование</a>
+                    <a href="#" class="action-btn action-secondary">Отчеты</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

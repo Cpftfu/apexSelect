@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Панель рекрутера - ApexSelect</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="dashboard-container">
+    <header class="header">
+        <div class="header-container">
+            <div>
+                <div class="brand">ApexSelect</div>
+                <div class="brand-slogan">HR платформа для подбора персонала</div>
+            </div>
+            <nav class="header-nav">
+                <a href="#" class="header-nav-link">Мои вакансии</a>
+                <a href="#" class="header-nav-link">Кандидаты</a>
+                <a href="#" class="header-nav-link">Отклики</a>
+                <a href="#" class="header-nav-link">Отчеты</a>
+                <form th:action="@{/logout}" method="post" style="display: inline;">
+                    <button type="submit" class="header-logout-btn">Выйти</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="dashboard-content">
+            <div class="welcome-card">
+                <h1>Панель рекрутера</h1>
+                <p>Эффективный подбор кандидатов для ваших вакансий</p>
+                
+                <div class="role-badge">РЕКРУТЕР</div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Активных вакансий</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">47</div>
+                        <div class="stat-label">Новых откликов</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">8</div>
+                        <div class="stat-label">Собеседований</div>
+                    </div>
+                </div>
+
+                <div class="dashboard-actions">
+                    <a href="#" class="action-btn action-primary">Создать вакансию</a>
+                    <a href="#" class="action-btn action-secondary">Просмотр кандидатов</a>
+                    <a href="#" class="action-btn action-secondary">Мои отклики</a>
+                    <a href="#" class="action-btn action-secondary">Календарь</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

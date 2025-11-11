@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Регистрация - ApexSelect</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-body">
+
+    <!-- Основной контент -->
+    <main class="auth-main">
+        <div class="auth-container">
+            <div class="card">
+                <div class="logo">
+                    <h1>Регистрация</h1>
+                    <p>Создайте свой аккаунт</p>
+                </div>
+                
+                <div class="accent-line"></div>
+                
+                <form th:action="@{/register}" method="post" th:object="${user}">
+                    <div class="form-group">
+                        <label for="firstName">Имя</label>
+                        <input type="text" id="firstName" th:field="*{firstName}" class="form-input" 
+                               placeholder="Введите ваше имя" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="lastName">Фамилия</label>
+                        <input type="text" id="lastName" th:field="*{lastName}" class="form-input" 
+                               placeholder="Введите вашу фамилию" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" th:field="*{email}" class="form-input" 
+                               placeholder="your.email@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Пароль</label>
+                        <input type="password" id="password" th:field="*{password}" class="form-input" 
+                               placeholder="Создайте надежный пароль" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Зарегистрироваться</button>
+                </form>
+                
+                <div class="links">
+                    <p class="link-text">Уже есть аккаунт?</p>
+                    <a th:href="@{/login}" class="link">Войти в систему</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

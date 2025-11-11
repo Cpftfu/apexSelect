@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Панель администратора - ApexSelect</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="dashboard-container">
+    <!-- Шапка -->
+    <header class="header">
+        <div class="header-container">
+            <div>
+                <div class="brand">ApexSelect</div>
+                <div class="brand-slogan">HR платформа для подбора персонала</div>
+            </div>
+            <nav class="header-nav">
+                <a href="#" class="header-nav-link">Пользователи</a>
+                <a href="#" class="header-nav-link">Вакансии</a>
+                <a href="#" class="header-nav-link">Статистика</a>
+                <a href="#" class="header-nav-link">Настройки</a>
+                <form th:action="@{/logout}" method="post" style="display: inline;">
+                    <button type="submit" class="header-logout-btn">Выйти</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="dashboard-content">
+            <div class="welcome-card">
+                <h1>Панель администратора</h1>
+                <p>Полный контроль над системой подбора персонала</p>
+                
+                <div class="role-badge">АДМИНИСТРАТОР</div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">156</div>
+                        <div class="stat-label">Пользователей</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">42</div>
+                        <div class="stat-label">Активных вакансий</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">89</div>
+                        <div class="stat-label">Новых откликов</div>
+                    </div>
+                </div>
+
+                <div class="dashboard-actions">
+                    <a href="#" class="action-btn action-primary">Управление пользователями</a>
+                    <a href="#" class="action-btn action-secondary">Системные настройки</a>
+                    <a href="#" class="action-btn action-secondary">Просмотр статистики</a>
+                    <a href="#" class="action-btn action-secondary">Роли и доступы</a>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <h2 style="color: var(--primary); margin-bottom: 20px; font-size: 20px;">Быстрые действия</h2>
+                <div class="quick-action-grid">
+                    <a href="#" class="quick-action-item">
+                        <div class="action-title">➕ Добавить пользователя</div>
+                        <div class="action-desc">Создать новую учетную запись</div>
+                    </a>
+                    <a href="#" class="quick-action-item">
+                        <div class="action-title">👥 Назначить роли</div>
+                        <div class="action-desc">Управление правами доступа</div>
+                    </a>
+                    <a href="#" class="quick-action-item">
+                        <div class="action-title">📊 Отчеты</div>
+                        <div class="action-desc">Статистика системы</div>
+                    </a>
+                    <a href="#" class="quick-action-item">
+                        <div class="action-title">⚙️ Настройки</div>
+                        <div class="action-desc">Конфигурация системы</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Личный кабинет - ApexSelect</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="dashboard-container">
+    <header class="header">
+        <div class="header-container">
+            <div>
+                <div class="brand">ApexSelect</div>
+                <div class="brand-slogan">HR платформа для подбора персонала</div>
+            </div>
+            <nav class="header-nav">
+                <a href="#" class="header-nav-link">Профиль</a>
+                <a href="#" class="header-nav-link">Вакансии</a>
+                <a href="#" class="header-nav-link">Мои отклики</a>
+                <form th:action="@{/logout}" method="post" style="display: inline;">
+                    <button type="submit" class="header-logout-btn">Выйти</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+
+    <main class="dashboard-main">
+        <div class="dashboard-content">
+            <div class="welcome-card">
+                <h1>Добро пожаловать!</h1>
+                <p>Мы рады видеть вас в системе подбора персонала ApexSelect</p>
+                
+                <div class="role-badge">КАНДИДАТ</div>
+                
+                <p>Здесь вы можете найти подходящие вакансии, откликнуться на интересные предложения и отслеживать статус ваших заявок.</p>
+                
+                <div class="dashboard-actions">
+                    <a href="#" class="action-btn action-primary">Найти вакансии</a>
+                    <a href="#" class="action-btn action-secondary">Мой профиль</a>
+                    <a href="#" class="action-btn action-secondary">История откликов</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
